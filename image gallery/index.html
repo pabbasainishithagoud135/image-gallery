@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Image Gallery</h1>
+
+    <div class="filters">
+        <button onclick="filterImages('all')">All</button>
+        <button onclick="filterImages('nature')">Nature</button>
+        <button onclick="filterImages('city')">City</button>
+    </div>
+
+    <div class="gallery">
+        <img src="images/pexels-jaymantri-4827.jpg" class="gallery-item nature">
+        <img src="images/pexels-pixabay-33109.jpg" class="gallery-item city">
+        <img src="images/pexels-pixabay-36717.jpg" class="gallery-item nature">
+        <img src="images/pexels-souvenirpixels-417074.jpg" class="gallery-item city">
+    </div>
+
+    <div class="lightbox" id="lightbox">
+        <span class="close" onclick="closeLightbox()">×</span>
+        <img class="lightbox-img" id="lightbox-img">
+        <button class="prev" onclick="changeImage(-1)">❮</button>
+        <button class="next" onclick="changeImage(1)">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
